@@ -1,0 +1,4 @@
+interface:
+  display_name: "HTML to ASP.NET MVC"
+  short_description: "Convert designed HTML into safe, maintainable ASP.NET MVC Razor views."
+  default_prompt: "Convert the supplied HTML UI into this ASP.NET MVC project using preflight analysis, project-family-specific Razor conventions, safe model binding and antiforgery, existing architecture, progressive verification, and a conversion report."
